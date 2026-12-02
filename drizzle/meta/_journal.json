@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795476720435,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795476720435,
+      "tag": "0002_shop_tables_prices_settings_orders",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795559140754,
+      "tag": "0003_convert_prices_to_per_package",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795559402241,
+      "tag": "0004_tier_price_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795560566204,
+      "tag": "0005_remove_stale_pinto_mid_price_replaced_by_omderooz",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1795587667686,
+      "tag": "0006_remove_stale_bulk_legume_prices_replaced_by_branded_packs",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1795588288414,
+      "tag": "0007_remove_lentil_premium_price_two_tiers_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1795685776859,
+      "tag": "0008_add_price_source_column",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1795959879440,
+      "tag": "0009_add_user_accounts_login",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1796199356297,
+      "tag": "0010_set_google_client_id_in_auth_settings",
+      "breakpoints": true
+    }
+  ]
+}

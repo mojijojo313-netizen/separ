@@ -1,0 +1,15 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [
+    {
+      "action": "refreshPrices",
+      "description": "Automatic price machine: fetch the latest wholesale prices for every branded food product and the direct-sale emergency-gear products — for the six 900 g legume packs first from سلام‌تامین (لوبیا قرمز/سفید کشت‌چین، لپه کشت‌چین، نخود عالیا، نخود کشت‌چین کرمانشاه) and باسلام غرفهٔ کشت‌چین (لوبیا چیتی کشت‌چین، باکس ۲۰ عددی), reading the wholesale per-pack price from the product page (carton price ÷ packs), then falling back to عمده‌روز, بابساطی and ترب — store each price with its source and date, and record a run report of updated and missed items",
+      "id": "spr-srwrdr-daily-prices",
+      "schedule": "daily in the morning (Asia/Tehran)"
+    }
+  ],
+  "name": "سپر — سروردار",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "spr-srwrdr"
+}

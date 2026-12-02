@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f5f6f4;
+  --surface: #ffffff;
+  --text: #17251e;
+  --dim: #52645a;
+  --border: #e2e7e1;
+  --accent: #0b7a55;
+  --radius: 24px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+html, body {
+  font-family: "Vazirmatn", system-ui, sans-serif;
+  background: #f5f6f4;
+  color: var(--text);
+}
+
+/* Phone tap targets: at least 32px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}
+
+/* Page transition: soft, short fade/slide (respects reduced motion). */
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.page-anim { animation: pageIn 0.28s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  .page-anim { animation: none; }
+}
+
+@keyframes drawerIn {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+.drawer-anim { animation: drawerIn 0.25s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  .drawer-anim { animation: none; }
+}
+
+/* ---- Rendered guide / booklet HTML (ported content) ---- */
+.guide-body p { line-height: 1.9; margin: 0 0 10px; font-size: 0.95rem; }
+.guide-body ul { padding-inline-start: 20px; margin: 0 0 10px; }
+.guide-body li { line-height: 1.9; margin-bottom: 4px; font-size: 0.95rem; }
+.guide-body .bk-sec { font-weight: 900; font-size: 1.12rem; margin: 18px 0 8px; color: #075c40; }
+.guide-body .bk-ch { font-weight: 800; font-size: 1.02rem; margin: 14px 0 6px; color: #0b7a55; }
+.guide-body .bk-sh { font-weight: 800; margin: 10px 0 4px; }
+.guide-body .bk-p { line-height: 1.95; }
+.guide-body .bk-note { background: #fbf0d5; border-radius: 14px; padding: 10px 12px; line-height: 1.9; font-size: 0.9rem; }
+.guide-body table.book-t { width: 100%; border-collapse: collapse; margin: 10px 0 16px; font-size: 0.82rem; background: rgba(255,255,255,0.75); border-radius: 12px; overflow: hidden; }
+.guide-body table.book-t th, .guide-body table.book-t td { border: 1px solid #e2e7e1; padding: 6px 8px; text-align: right; line-height: 1.7; }
+.guide-body table.book-t th { background: #eff2ee; font-weight: 800; }
+.guide-body table.book-t tr.total td { font-weight: 900; background: #fbf0d5; }
+
+/* ---- Rendered drug-guide HTML (ported content) ---- */
+.meds-body .med-warn { background: #fbe9e4; border: 1.5px solid #e0a294; color: #8c2b1e; border-radius: 16px; padding: 12px 14px; line-height: 1.9; font-size: 0.92rem; margin-bottom: 14px; }
+.meds-body details.med-cat { background: rgba(255,255,255,0.88); border: 1.5px solid var(--border); border-radius: 18px; margin-bottom: 10px; overflow: hidden; }
+.meds-body details.med-cat > summary { cursor: pointer; font-weight: 900; font-size: 1.05rem; padding: 14px 16px; list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 3rem; }
+.meds-body details.med-cat > summary::-webkit-details-marker { display: none; }
+.meds-body details.med-cat .body { padding: 0 14px 12px; }
+.meds-body .drug { border-top: 1px dashed #c9d4c9; padding: 10px 2px; }
+.meds-body .drug-top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; margin-bottom: 4px; }
+.meds-body .drug-name { font-weight: 900; }
+.meds-body .drug-form { font-size: 0.8rem; color: var(--dim); white-space: nowrap; }
+.meds-body .drug p { line-height: 1.85; font-size: 0.9rem; margin: 0 0 6px; }
+.meds-body .drug-note { background: #fbf0d5; border-radius: 12px; padding: 8px 10px; }
